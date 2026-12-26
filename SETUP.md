@@ -1,0 +1,69 @@
+# Set up your computer (Windows)
+
+You only do this once. By the end you can open a lesson and run code in it.
+
+You will install two things:
+
+- **Python**, the language that runs your code.
+- **VS Code**, the editor where you read lessons and write code.
+
+## 1. Install Python
+
+1. Go to [python.org/downloads](https://www.python.org/downloads/) and install the **Python install manager**. It is also in the [Microsoft Store](https://apps.microsoft.com/detail/9NQ7512CXL7T).
+2. Open the Start menu, type `PowerShell` and press Enter. This opens a terminal, a window where you type commands.
+3. Type this command and press Enter:
+
+   ```powershell
+   py install 3.13
+   ```
+
+4. Check that it worked. This should list a 3.13 version:
+
+   ```powershell
+   py list
+   ```
+
+The course uses Python 3.13 because PyTorch, which you need from lesson 19, supports it on Windows. The very newest Python release is sometimes not supported yet.
+
+## 2. Install VS Code
+
+1. Download it from [code.visualstudio.com](https://code.visualstudio.com/) and run the installer.
+2. Open VS Code and press `Ctrl+Shift+X` to open Extensions.
+3. Search for and install **Python** and **Jupyter**, both published by Microsoft.
+
+## 3. Get the course files
+
+1. On this repository's GitHub page, click the green **Code** button, then **Download ZIP**.
+2. Right-click the downloaded file, choose **Extract All**, and pick a folder you will remember, such as Documents.
+3. In VS Code, choose **File > Open Folder** and select the extracted folder that contains `README.md`.
+4. If VS Code asks whether you trust the authors, choose **Yes**. Notebooks can't run until you do.
+
+## 4. Create the course environment
+
+An environment is a private folder of Python packages for one project. It keeps this course separate from anything else on your computer.
+
+In VS Code, choose **Terminal > New Terminal**, then run these two commands one at a time:
+
+```powershell
+py -V:3.13 -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+```
+
+The second command can take a minute.
+
+## 5. Open lesson 1
+
+1. In the file list on the left, open `lessons`, then `01-setup-and-first-programs`, then `lesson.ipynb`.
+2. Click **Select Kernel** at the top right, choose **Python Environments**, then choose the one named `.venv`. If you don't see **Python Environments**, choose **Select Another Kernel** first. The kernel is the running Python that executes your code.
+3. Click the first code cell and press `Shift+Enter`.
+
+If a message appears under the cell, you are ready to learn.
+
+## If something goes wrong
+
+| What you see | What to try |
+| --- | --- |
+| `py` is not recognized | Close the terminal and open a new one. If it still fails, search Start for "Manage app execution aliases" and turn on the Python entries. |
+| `.venv` is not in the kernel list | Press `Ctrl+Shift+P`, run **Developer: Reload Window**, then try again. |
+| `requirements.txt` not found | The wrong folder is open. Use **File > Open Folder** and pick the one that contains `README.md`. |
+| VS Code asks to install `ipykernel` | Run the second command in step 4 again, and check that you selected `.venv`. |
