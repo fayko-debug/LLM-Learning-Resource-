@@ -1,3 +1,11 @@
 .venv/
 .ipynb_checkpoints/
 __pycache__/
+
+# Files that lessons create while they run
+lessons/**/*.txt
+lessons/**/*.pt
+projects/**/*.txt
+projects/**/*.pt
+projects/**/data/
+lessons/**/data/

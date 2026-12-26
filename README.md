@@ -14,6 +14,9 @@ A hands-on course that starts with your first line of Python and ends with build
 | --- | --- | --- |
 | 1 | Setup and first programs | [Lesson](lessons/01-setup-and-first-programs/lesson.ipynb), [solutions](lessons/01-setup-and-first-programs/solutions.ipynb) |
 | 2 | Lists, loops and conditions | [Lesson](lessons/02-lists-loops-and-conditions/lesson.ipynb), [solutions](lessons/02-lists-loops-and-conditions/solutions.ipynb) |
+| 3 | Functions, dictionaries and files | [Lesson](lessons/03-functions-dictionaries-and-files/lesson.ipynb), [solutions](lessons/03-functions-dictionaries-and-files/solutions.ipynb) |
+| 4 | Classes and debugging | [Lesson](lessons/04-classes-and-debugging/lesson.ipynb), [solutions](lessons/04-classes-and-debugging/solutions.ipynb) |
+| 5 | NumPy arrays and plotting | [Lesson](lessons/05-numpy-arrays-and-plotting/lesson.ipynb), [solutions](lessons/05-numpy-arrays-and-plotting/solutions.ipynb) |
 
 ## Course outline
 
