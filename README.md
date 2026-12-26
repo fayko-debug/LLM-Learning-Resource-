@@ -32,6 +32,9 @@ A hands-on course that starts with your first line of Python and ends with build
 | 18 | Your own autograd engine | [Lesson](lessons/18-your-own-autograd-engine/lesson.ipynb), [solutions](lessons/18-your-own-autograd-engine/solutions.ipynb) |
 | 19 | PyTorch and the GPU | [Lesson](lessons/19-pytorch-and-the-gpu/lesson.ipynb), [solutions](lessons/19-pytorch-and-the-gpu/solutions.ipynb) |
 | 20 | Training well | [Lesson](lessons/20-training-well/lesson.ipynb), [solutions](lessons/20-training-well/solutions.ipynb) |
+| 21 | Text as data and tokenization | [Lesson](lessons/21-text-as-data-and-tokenization/lesson.ipynb), [solutions](lessons/21-text-as-data-and-tokenization/solutions.ipynb) |
+| 22 | A first language model | [Lesson](lessons/22-a-first-language-model/lesson.ipynb), [solutions](lessons/22-a-first-language-model/solutions.ipynb) |
+| 23 | Embeddings | [Lesson](lessons/23-embeddings/lesson.ipynb), [solutions](lessons/23-embeddings/solutions.ipynb) |
 
 ## Projects
 
