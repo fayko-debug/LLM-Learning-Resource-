@@ -63,6 +63,16 @@ The second command can take a minute.
 
 If a message appears under the cell, you are ready to learn.
 
+## Getting new lessons
+
+New lessons are added over time. To add one without losing your work:
+
+1. Download the ZIP file again and extract it to a **different** folder, such as Downloads.
+2. Open its `lessons` folder and copy the new lesson's folder.
+3. Paste it into the `lessons` folder of the course you already set up.
+
+Don't copy over lessons you have started, because that replaces your answers.
+
 ## If something goes wrong
 
 | What you see | What to try |

@@ -13,6 +13,7 @@ A hands-on course that starts with your first line of Python and ends with build
 | Lesson | Topic | Files |
 | --- | --- | --- |
 | 1 | Setup and first programs | [Lesson](lessons/01-setup-and-first-programs/lesson.ipynb), [solutions](lessons/01-setup-and-first-programs/solutions.ipynb) |
+| 2 | Lists, loops and conditions | [Lesson](lessons/02-lists-loops-and-conditions/lesson.ipynb), [solutions](lessons/02-lists-loops-and-conditions/solutions.ipynb) |
 
 ## Course outline
 
