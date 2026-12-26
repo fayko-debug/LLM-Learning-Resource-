@@ -25,6 +25,13 @@ A hands-on course that starts with your first line of Python and ends with build
 | 11 | Derivatives | [Lesson](lessons/11-derivatives/lesson.ipynb), [solutions](lessons/11-derivatives/solutions.ipynb) |
 | 12 | Gradients, the chain rule and matrix calculus | [Lesson](lessons/12-gradients-and-the-chain-rule/lesson.ipynb), [solutions](lessons/12-gradients-and-the-chain-rule/solutions.ipynb) |
 | 13 | Logarithms, probability and sampling | [Lesson](lessons/13-logarithms-probability-and-sampling/lesson.ipynb), [solutions](lessons/13-logarithms-probability-and-sampling/solutions.ipynb) |
+| 14 | The machine learning recipe | [Lesson](lessons/14-the-machine-learning-recipe/lesson.ipynb), [solutions](lessons/14-the-machine-learning-recipe/solutions.ipynb) |
+| 15 | Classification | [Lesson](lessons/15-classification/lesson.ipynb), [solutions](lessons/15-classification/solutions.ipynb) |
+| 16 | From one neuron to a network | [Lesson](lessons/16-from-one-neuron-to-a-network/lesson.ipynb), [solutions](lessons/16-from-one-neuron-to-a-network/solutions.ipynb) |
+| 17 | Backpropagation | [Lesson](lessons/17-backpropagation/lesson.ipynb), [solutions](lessons/17-backpropagation/solutions.ipynb) |
+| 18 | Your own autograd engine | [Lesson](lessons/18-your-own-autograd-engine/lesson.ipynb), [solutions](lessons/18-your-own-autograd-engine/solutions.ipynb) |
+| 19 | PyTorch and the GPU | [Lesson](lessons/19-pytorch-and-the-gpu/lesson.ipynb), [solutions](lessons/19-pytorch-and-the-gpu/solutions.ipynb) |
+| 20 | Training well | [Lesson](lessons/20-training-well/lesson.ipynb), [solutions](lessons/20-training-well/solutions.ipynb) |
 
 ## Projects
 
@@ -32,6 +39,7 @@ A hands-on course that starts with your first line of Python and ends with build
 | --- | --- | --- |
 | After lesson 10 | Compress a photo with SVD | [Project](projects/10-project-compress-a-photo/project.ipynb), [solutions](projects/10-project-compress-a-photo/solutions.ipynb) |
 | After lesson 13 | Fit a line to real data | [Project](projects/13-project-fit-a-line/project.ipynb), [solutions](projects/13-project-fit-a-line/solutions.ipynb) |
+| After lesson 20 | Read handwritten digits, twice | [Project](projects/20-project-read-handwritten-digits/project.ipynb), [solutions](projects/20-project-read-handwritten-digits/solutions.ipynb) |
 
 ## Course outline
 

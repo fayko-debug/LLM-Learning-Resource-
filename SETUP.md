@@ -73,6 +73,12 @@ New lessons are added over time. To add one without losing your work:
 
 Don't copy over lessons you have started, because that replaces your answers.
 
+Some lessons need extra packages, and each one gives the command at the top. From lesson 19 you need PyTorch, which is a download of several GB:
+
+```powershell
+.venv\Scripts\python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+```
+
 ## If something goes wrong
 
 | What you see | What to try |
