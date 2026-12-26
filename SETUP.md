@@ -9,19 +9,23 @@ You will install two things:
 
 ## 1. Install Python
 
+Follow these steps even if you already have Python. A second version won't interfere with the one you have.
+
 1. Go to [python.org/downloads](https://www.python.org/downloads/) and install the **Python install manager**. It is also in the [Microsoft Store](https://apps.microsoft.com/detail/9NQ7512CXL7T).
 2. Open the Start menu, type `PowerShell` and press Enter. This opens a terminal, a window where you type commands.
 3. Type this command and press Enter:
 
    ```powershell
-   py install 3.13
+   pymanager install 3.13
    ```
 
 4. Check that it worked. This should list a 3.13 version:
 
    ```powershell
-   py list
+   pymanager list
    ```
+
+This guide types `pymanager` where other guides type `py`. On a computer that has had Python before, `py` can belong to an older tool that doesn't understand `install`.
 
 The course uses Python 3.13 because PyTorch, which you need from lesson 19, supports it on Windows. The very newest Python release is sometimes not supported yet.
 
@@ -45,7 +49,7 @@ An environment is a private folder of Python packages for one project. It keeps 
 In VS Code, choose **Terminal > New Terminal**, then run these two commands one at a time:
 
 ```powershell
-py -V:3.13 -m venv .venv
+pymanager exec -V:3.13 -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
 ```
 
@@ -63,7 +67,8 @@ If a message appears under the cell, you are ready to learn.
 
 | What you see | What to try |
 | --- | --- |
-| `py` is not recognized | Close the terminal and open a new one. If it still fails, search Start for "Manage app execution aliases" and turn on the Python entries. |
+| `can't open file ... install` | You typed `py install`, and an older Python launcher answered. Use `pymanager install 3.13` instead. |
+| `pymanager` is not recognized | Check that you installed the **Python install manager**, not a standalone Python installer. Then close the terminal and open a new one. If it still fails, search Start for "Manage app execution aliases" and turn on the Python entries. |
 | `.venv` is not in the kernel list | Press `Ctrl+Shift+P`, run **Developer: Reload Window**, then try again. |
 | `requirements.txt` not found | The wrong folder is open. Use **File > Open Folder** and pick the one that contains `README.md`. |
 | VS Code asks to install `ipykernel` | Run the second command in step 4 again, and check that you selected `.venv`. |
