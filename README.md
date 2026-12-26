@@ -35,6 +35,11 @@ A hands-on course that starts with your first line of Python and ends with build
 | 21 | Text as data and tokenization | [Lesson](lessons/21-text-as-data-and-tokenization/lesson.ipynb), [solutions](lessons/21-text-as-data-and-tokenization/solutions.ipynb) |
 | 22 | A first language model | [Lesson](lessons/22-a-first-language-model/lesson.ipynb), [solutions](lessons/22-a-first-language-model/solutions.ipynb) |
 | 23 | Embeddings | [Lesson](lessons/23-embeddings/lesson.ipynb), [solutions](lessons/23-embeddings/solutions.ipynb) |
+| 24 | Attention | [Lesson](lessons/24-attention/lesson.ipynb), [solutions](lessons/24-attention/solutions.ipynb) |
+| 25 | Multiple heads, masking and position | [Lesson](lessons/25-multiple-heads-masking-and-position/lesson.ipynb), [solutions](lessons/25-multiple-heads-masking-and-position/solutions.ipynb) |
+| 26 | The transformer block | [Lesson](lessons/26-the-transformer-block/lesson.ipynb), [solutions](lessons/26-the-transformer-block/solutions.ipynb) |
+| 27 | Training on the GPU | [Lesson](lessons/27-training-on-the-gpu/lesson.ipynb), [solutions](lessons/27-training-on-the-gpu/solutions.ipynb) |
+| 28 | Generating text | [Lesson](lessons/28-generating-text/lesson.ipynb), [solutions](lessons/28-generating-text/solutions.ipynb) |
 
 ## Projects
 
@@ -43,6 +48,7 @@ A hands-on course that starts with your first line of Python and ends with build
 | After lesson 10 | Compress a photo with SVD | [Project](projects/10-project-compress-a-photo/project.ipynb), [solutions](projects/10-project-compress-a-photo/solutions.ipynb) |
 | After lesson 13 | Fit a line to real data | [Project](projects/13-project-fit-a-line/project.ipynb), [solutions](projects/13-project-fit-a-line/solutions.ipynb) |
 | After lesson 20 | Read handwritten digits, twice | [Project](projects/20-project-read-handwritten-digits/project.ipynb), [solutions](projects/20-project-read-handwritten-digits/solutions.ipynb) |
+| After lesson 28 | Train your own GPT | [Project](projects/28-project-train-your-own-gpt/project.ipynb), [solutions](projects/28-project-train-your-own-gpt/solutions.ipynb) |
 
 ## Course outline
 
