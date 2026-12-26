@@ -79,6 +79,14 @@ Some lessons need extra packages, and each one gives the command at the top. Fro
 .venv\Scripts\python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
 ```
 
+From lesson 29 you also need the libraries for working with published models:
+
+```powershell
+.venv\Scripts\python -m pip install transformers accelerate peft datasets bitsandbytes
+```
+
+These lessons download models from Hugging Face into a hidden folder named `.cache` in your user folder. Most are a few hundred MB. The 3B model in the last fine-tuning project is about 6 GB.
+
 ## If something goes wrong
 
 | What you see | What to try |
@@ -87,4 +95,7 @@ Some lessons need extra packages, and each one gives the command at the top. Fro
 | `pymanager` is not recognized | Check that you installed the **Python install manager**, not a standalone Python installer. Then close the terminal and open a new one. If it still fails, search Start for "Manage app execution aliases" and turn on the Python entries. |
 | `.venv` is not in the kernel list | Press `Ctrl+Shift+P`, run **Developer: Reload Window**, then try again. |
 | `requirements.txt` not found | The wrong folder is open. Use **File > Open Folder** and pick the one that contains `README.md`. |
+| `CUDA out of memory` | Restart the kernel, close games and other programs that use the graphics card, and lower the batch size. |
+| `torch.cuda.is_available()` is `False` | You have the version of PyTorch without card support. Run `.venv\Scripts\python -m pip uninstall torch torchvision`, then the PyTorch command above again. Update your NVIDIA driver if that doesn't help. |
+| A warning about unauthenticated requests or symlinks from Hugging Face | You can ignore it. |
 | VS Code asks to install `ipykernel` | Run the second command in step 4 again, and check that you selected `.venv`. |

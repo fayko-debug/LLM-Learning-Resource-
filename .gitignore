@@ -9,3 +9,5 @@ projects/**/*.txt
 projects/**/*.pt
 projects/**/data/
 lessons/**/data/
+lessons/**/*-adapter/
+projects/**/*-adapter/

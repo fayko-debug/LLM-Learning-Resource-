@@ -40,6 +40,13 @@ A hands-on course that starts with your first line of Python and ends with build
 | 26 | The transformer block | [Lesson](lessons/26-the-transformer-block/lesson.ipynb), [solutions](lessons/26-the-transformer-block/solutions.ipynb) |
 | 27 | Training on the GPU | [Lesson](lessons/27-training-on-the-gpu/lesson.ipynb), [solutions](lessons/27-training-on-the-gpu/solutions.ipynb) |
 | 28 | Generating text | [Lesson](lessons/28-generating-text/lesson.ipynb), [solutions](lessons/28-generating-text/solutions.ipynb) |
+| 29 | Modern architectures | [Lesson](lessons/29-modern-architectures/lesson.ipynb), [solutions](lessons/29-modern-architectures/solutions.ipynb) |
+| 30 | Pretraining at scale | [Lesson](lessons/30-pretraining-at-scale/lesson.ipynb), [solutions](lessons/30-pretraining-at-scale/solutions.ipynb) |
+| 31 | Fine-tuning with LoRA and QLoRA | [Lesson](lessons/31-fine-tuning-with-lora/lesson.ipynb), [solutions](lessons/31-fine-tuning-with-lora/solutions.ipynb) |
+| 32 | Instruction following and reasoning | [Lesson](lessons/32-instruction-following-and-reasoning/lesson.ipynb), [solutions](lessons/32-instruction-following-and-reasoning/solutions.ipynb) |
+| 33 | Evaluation | [Lesson](lessons/33-evaluation/lesson.ipynb), [solutions](lessons/33-evaluation/solutions.ipynb) |
+| 34 | Efficient inference | [Lesson](lessons/34-efficient-inference/lesson.ipynb), [solutions](lessons/34-efficient-inference/solutions.ipynb) |
+| 35 | Reading papers | [Lesson](lessons/35-reading-papers/lesson.ipynb), [solutions](lessons/35-reading-papers/solutions.ipynb) |
 
 ## Projects
 
@@ -49,6 +56,8 @@ A hands-on course that starts with your first line of Python and ends with build
 | After lesson 13 | Fit a line to real data | [Project](projects/13-project-fit-a-line/project.ipynb), [solutions](projects/13-project-fit-a-line/solutions.ipynb) |
 | After lesson 20 | Read handwritten digits, twice | [Project](projects/20-project-read-handwritten-digits/project.ipynb), [solutions](projects/20-project-read-handwritten-digits/solutions.ipynb) |
 | After lesson 28 | Train your own GPT | [Project](projects/28-project-train-your-own-gpt/project.ipynb), [solutions](projects/28-project-train-your-own-gpt/solutions.ipynb) |
+| After lesson 35 | Fine-tune a 3B model | [Project](projects/35-project-fine-tune-a-3b-model/project.ipynb), [solutions](projects/35-project-fine-tune-a-3b-model/solutions.ipynb) |
+| After lesson 35 | Final project: reproduce a paper | [Project](projects/36-project-reproduce-a-paper/project.ipynb), [solutions](projects/36-project-reproduce-a-paper/solutions.ipynb) |
 
 ## Course outline
 
