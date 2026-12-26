@@ -22,12 +22,16 @@ A hands-on course that starts with your first line of Python and ends with build
 | 8 | Matrices as transformations | [Lesson](lessons/08-matrices-as-transformations/lesson.ipynb), [solutions](lessons/08-matrices-as-transformations/solutions.ipynb) |
 | 9 | Span, basis and rank | [Lesson](lessons/09-span-basis-and-rank/lesson.ipynb), [solutions](lessons/09-span-basis-and-rank/solutions.ipynb) |
 | 10 | Eigenvectors and SVD | [Lesson](lessons/10-eigenvectors-and-svd/lesson.ipynb), [solutions](lessons/10-eigenvectors-and-svd/solutions.ipynb) |
+| 11 | Derivatives | [Lesson](lessons/11-derivatives/lesson.ipynb), [solutions](lessons/11-derivatives/solutions.ipynb) |
+| 12 | Gradients, the chain rule and matrix calculus | [Lesson](lessons/12-gradients-and-the-chain-rule/lesson.ipynb), [solutions](lessons/12-gradients-and-the-chain-rule/solutions.ipynb) |
+| 13 | Logarithms, probability and sampling | [Lesson](lessons/13-logarithms-probability-and-sampling/lesson.ipynb), [solutions](lessons/13-logarithms-probability-and-sampling/solutions.ipynb) |
 
 ## Projects
 
 | When | Project | Files |
 | --- | --- | --- |
 | After lesson 10 | Compress a photo with SVD | [Project](projects/10-project-compress-a-photo/project.ipynb), [solutions](projects/10-project-compress-a-photo/solutions.ipynb) |
+| After lesson 13 | Fit a line to real data | [Project](projects/13-project-fit-a-line/project.ipynb), [solutions](projects/13-project-fit-a-line/solutions.ipynb) |
 
 ## Course outline
 
