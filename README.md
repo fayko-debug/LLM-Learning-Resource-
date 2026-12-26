@@ -17,6 +17,17 @@ A hands-on course that starts with your first line of Python and ends with build
 | 3 | Functions, dictionaries and files | [Lesson](lessons/03-functions-dictionaries-and-files/lesson.ipynb), [solutions](lessons/03-functions-dictionaries-and-files/solutions.ipynb) |
 | 4 | Classes and debugging | [Lesson](lessons/04-classes-and-debugging/lesson.ipynb), [solutions](lessons/04-classes-and-debugging/solutions.ipynb) |
 | 5 | NumPy arrays and plotting | [Lesson](lessons/05-numpy-arrays-and-plotting/lesson.ipynb), [solutions](lessons/05-numpy-arrays-and-plotting/solutions.ipynb) |
+| 6 | Vectors and dot products | [Lesson](lessons/06-vectors-and-dot-products/lesson.ipynb), [solutions](lessons/06-vectors-and-dot-products/solutions.ipynb) |
+| 7 | Matrix multiplication | [Lesson](lessons/07-matrix-multiplication/lesson.ipynb), [solutions](lessons/07-matrix-multiplication/solutions.ipynb) |
+| 8 | Matrices as transformations | [Lesson](lessons/08-matrices-as-transformations/lesson.ipynb), [solutions](lessons/08-matrices-as-transformations/solutions.ipynb) |
+| 9 | Span, basis and rank | [Lesson](lessons/09-span-basis-and-rank/lesson.ipynb), [solutions](lessons/09-span-basis-and-rank/solutions.ipynb) |
+| 10 | Eigenvectors and SVD | [Lesson](lessons/10-eigenvectors-and-svd/lesson.ipynb), [solutions](lessons/10-eigenvectors-and-svd/solutions.ipynb) |
+
+## Projects
+
+| When | Project | Files |
+| --- | --- | --- |
+| After lesson 10 | Compress a photo with SVD | [Project](projects/10-project-compress-a-photo/project.ipynb), [solutions](projects/10-project-compress-a-photo/solutions.ipynb) |
 
 ## Course outline
 
